@@ -1,0 +1,85 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Formulaře</title>
+  </head>
+  <body>
+          <h1>Formulaře</h1>
+    
+    <form>
+    <fieldset>
+    <legend>Textove vstupy</legend>
+    <label>Jmeno</label>
+    <input type="text"name ="jmeno" placeholder="Adam">   <br>
+     
+    <label>Přimeni</label>
+    <input type="text"name = "přimeni" placeholder="Novak">   <br>
+    
+    <label>Email</label>
+    <input type="email" name="email" placeholder="jmeno@doma.cz"> <br>
+    
+    <label>Telefon</label>
+    <input type="tel" name="telefon" placeholder="+420 000 000 000"> <br>
+    
+    <label for="heslo">Heslo</label>
+    <input name="heslo" type="password" placeholder="Min. 8 znaku" min leunght="8">  <br>
+    
+    </fieldset>
+    
+   <fieldset>
+   
+   <legend>Čislo,datum a čas</legend>
+   <label>Věk</label>
+    <input name="vek" type="number" min="10" max="100" step="10" placeholder="10-100">  <br>
+   
+   <label>Datum</label>
+    <input name="datum" type="date" > <br>
+    
+    <label>Čas</label>
+    <input name="cas" type="time"> <br>
+    
+    <label>Barva</label>
+    <input name="barva" type="color"
+    
+    <label>Posuvnik</label>
+    <input name="posuvnik" type="range" min="1" max="10" value="3">
+        </fieldset>
+        
+        <fieldset>
+            <legend>Vyběry</legend>
+            <label>Třida</label>
+            <select>
+            <option value="">-vyber-</option>
+            <option value="1A">1A</option>
+            <option value="1B">1B</option>
+            <option value="1C">1C</option>
+            </select>       <br>
+            
+            <label>Země(datalist)</label>
+            <input name="zeme" placeholder="Napiš zemi..." list="zeme-list">
+             <datalist id="zeme-list">
+            <option value="Česko"></option>
+            <option value="Slovensko"></option>
+            <option value="Rakousko"></option>
+            <option value="Polsko"></option>
+            </datalist>
+            
+            <label><input type="checkbox" name="html" value="html"> HTML</label>
+            
+            <label>Pohlavi</label>
+            <label><input type="radio" name="pohlavi" value="zena"></label>
+            <label><input type="radio" name="pohlavi" value="muz"></label>
+            <label><input type="radio" name="pohlavi" value="jine"></label>
+            
+            </fieldset>          
+    
+   </fieldset>
+   
+   
+    <button type="submit">Odeslat</button>
+    
+    
+    </form>
+  </body>
+</html>
